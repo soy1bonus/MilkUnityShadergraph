@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "MilkUnityShadergraph.sln"
+    "dotnet.defaultSolution": "MilkUnityShadergraph.slnx"
 }

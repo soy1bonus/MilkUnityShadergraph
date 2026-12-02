@@ -25,9 +25,10 @@ Material:
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
-  - _ALBEDO_TEXTURE_USAGE_COLOR
+  - _ALBEDO_TEXTURE_USAGE_ALL
+  - _ALBEDO_VC_USAGE_NONE
+  m_InvalidKeywords:
   - _ALBEDO_VC_USAGE_OFF
-  m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1
   m_DoubleSidedGI: 0
@@ -87,12 +88,20 @@ Material:
         m_Texture: {fileID: 2800000, guid: cbf448083c2db9140831166167c05224, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _NormalBlock_817e845448e044a7a8f9e2efb894e875_NormalTexture1_915747782_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _NormalDetail_Texture:
         m_Texture: {fileID: 2800000, guid: e06b3d9311c3b4d478920edef6c6e308, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Normal_Texture:
         m_Texture: {fileID: 2800000, guid: e06b3d9311c3b4d478920edef6c6e308, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_Texture_1:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
@@ -142,13 +151,14 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
+    - _ENABLE_DETAIL_MAP: 0
     - _EnvironmentReflections: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Metallic: 0
     - _Mode: 0
-    - _NormalDetail_Scale: 0.5
+    - _NormalDetail_Scale: 0.266
     - _NormalDetail_Strength: 0.5
     - _Normal_Strength: 1
     - _OcclusionStrength: 1
@@ -164,7 +174,7 @@ Material:
     - _SrcBlendAlpha: 1
     - _Surface: 0
     - _UVSCALE_CHANNEL: 0
-    - _UVScale: 0.5
+    - _UVScale: 0.25
     - _UVSec: 0
     - _UV_Scale: 0.5
     - _WorkflowMode: 1
